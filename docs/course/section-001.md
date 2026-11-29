@@ -2,11 +2,13 @@
 
 Wednesday and Friday · 10–11:20 a.m. · CKB 313
 
-## Due Friday, Nov 20 at 10 a.m. Eastern {#before-next-class}
+## Review 3: Integrated Build {#before-next-class}
 
-- **Creative project:** Show one working task from sign-in to a saved result. Link your work, source, and project record in [Creative Review 2 in Canvas](https://njit.instructure.com/courses/70712/assignments/769199).
-- **Portfolio:** Submit a readable draft with two small layouts using the same content in [Portfolio Review 2 in Canvas](https://njit.instructure.com/courses/70712/assignments/769207).
+- [Creative project: Review 3 in Canvas](https://njit.instructure.com/courses/70712/assignments/769200)
+- [Portfolio: Review 3 in Canvas](https://njit.instructure.com/courses/70712/assignments/769208)
 
-**Example · Creative project:** “I signed in, saved an item to my campus event list, and reopened the list. The item was still there. Here are my app, source, and project record.”
+Check Canvas for what to submit and when it’s due.
 
-[Remaining due dates, including group work](/course/schedule) · [What to hand in](/course/milestones) · [Demo Day and the Zoom final](/demo-days)
+**Catching up?** [Creative Review 2](https://njit.instructure.com/courses/70712/assignments/769199). [Portfolio Review 2](https://njit.instructure.com/courses/70712/assignments/769207).
+
+[Remaining due dates](/course/schedule) · [What to hand in](/course/milestones) · [Demo Day and the Zoom final](/demo-days)
