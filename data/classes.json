@@ -399,7 +399,7 @@
       },
       {
         "date": "2026-12-09",
-        "label": "Wed Dec 9 · Planned regular-class Demo Day",
+        "label": "Wed Dec 9 · Regular-class Demo Day",
         "bring": "Your assigned time if announced, all three products, source/spec and evidence.",
         "work": "Demonstrate if scheduled; give useful feedback on classmates’ work.",
         "review": "Explain your contribution, one choice, a check and a meaningful improvement.",
@@ -414,16 +414,16 @@
           "link": "/examples/",
           "text": "Worked examples"
         },
-        "note": "Regular-class demo dates are planned; Canvas will confirm slots, duration and delivery details.",
+        "note": "Slides are optional. Check Canvas for presentation details.",
         "win": "Show what you built, explain your contribution and describe what you learned."
       },
       {
         "date": "2026-12-11",
-        "label": "Fri Dec 11 · Planned regular-class Demo Day",
+        "label": "Fri Dec 11 · Regular-class Demo Day",
         "bring": "Your assigned time if announced, all three products, source/spec and evidence.",
         "work": "Demonstrate if scheduled; give useful feedback on classmates’ work.",
         "review": "Explain your contribution, one choice, a check and a meaningful improvement.",
-        "update": "Keep the same URLs and follow actual instructor feedback.",
+        "update": "Submit all three final portfolio page URLs in Canvas by 11:20 a.m. Eastern.",
         "due": [],
         "next": [],
         "guide": {
@@ -434,27 +434,27 @@
           "link": "/examples/",
           "text": "Worked examples"
         },
-        "note": "Regular-class demo dates are planned; Canvas will confirm slots, duration and delivery details.",
+        "note": "Slides are optional. Check Canvas for presentation details.",
         "win": "Show what you built, explain your contribution and describe what you learned."
       },
       {
         "date": "2026-12-16",
-        "label": "Wed Dec 16 · Announced final / redo block",
+        "label": "Wed Dec 16 · Zoom redo only",
         "bring": "Confirmed presentation instructions and working project links.",
-        "work": "Remaining presentations and needed redos, 2:30–5 p.m. Eastern.",
+        "work": "Zoom redo, 2:30–5 p.m. Eastern, only for students who receive a zero.",
         "review": "Explain actual work and evidence; identify limits.",
         "update": "Follow the instructor’s confirmed final arrangements.",
         "due": [],
         "next": [],
         "guide": {
           "link": "/demo-days",
-          "text": "Final presentation details"
+          "text": "Demo and redo details"
         },
         "example": {
           "link": "/examples/",
           "text": "Worked examples"
         },
-        "note": "Both sections share the announced block. Canvas says Zoom; Registrar lists FMH 408. Delivery details must be confirmed.",
+        "note": "See Canvas for eligibility and joining details.",
         "win": "Show what you built, explain your contribution and describe what you learned."
       }
     ]
@@ -859,7 +859,7 @@
       },
       {
         "date": "2026-12-07",
-        "label": "Mon Dec 7 · Planned regular-class Demo Day",
+        "label": "Mon Dec 7 · Regular-class Demo Day",
         "bring": "Your assigned time if announced, all three products, source/spec and evidence.",
         "work": "Demonstrate if scheduled; give useful feedback on classmates’ work.",
         "review": "Explain your contribution, one choice, a check and a meaningful improvement.",
@@ -874,16 +874,16 @@
           "link": "/examples/",
           "text": "Worked examples"
         },
-        "note": "Regular-class demo dates are planned; Canvas will confirm slots, duration and delivery details.",
+        "note": "Slides are optional. Check Canvas for presentation details.",
         "win": "Show what you built, explain your contribution and describe what you learned."
       },
       {
         "date": "2026-12-10",
-        "label": "Thu Dec 10 · Planned regular-class Demo Day",
+        "label": "Thu Dec 10 · Regular-class Demo Day",
         "bring": "Your assigned time if announced, all three products, source/spec and evidence.",
         "work": "Demonstrate if scheduled; give useful feedback on classmates’ work.",
         "review": "Explain your contribution, one choice, a check and a meaningful improvement.",
-        "update": "Keep the same URLs and follow actual instructor feedback.",
+        "update": "Submit all three final portfolio page URLs in Canvas by 3:50 p.m. Eastern.",
         "due": [],
         "next": [],
         "guide": {
@@ -894,27 +894,27 @@
           "link": "/examples/",
           "text": "Worked examples"
         },
-        "note": "Regular-class demo dates are planned; Canvas will confirm slots, duration and delivery details.",
+        "note": "Slides are optional. Check Canvas for presentation details.",
         "win": "Show what you built, explain your contribution and describe what you learned."
       },
       {
         "date": "2026-12-16",
-        "label": "Wed Dec 16 · Announced final / redo block",
+        "label": "Wed Dec 16 · Zoom redo only",
         "bring": "Confirmed presentation instructions and working project links.",
-        "work": "Remaining presentations and needed redos, 2:30–5 p.m. Eastern.",
+        "work": "Zoom redo, 2:30–5 p.m. Eastern, only for students who receive a zero.",
         "review": "Explain actual work and evidence; identify limits.",
         "update": "Follow the instructor’s confirmed final arrangements.",
         "due": [],
         "next": [],
         "guide": {
           "link": "/demo-days",
-          "text": "Final presentation details"
+          "text": "Demo and redo details"
         },
         "example": {
           "link": "/examples/",
           "text": "Worked examples"
         },
-        "note": "Both sections share the announced block. Canvas says Zoom; Registrar lists FMH 408. Delivery details must be confirmed.",
+        "note": "See Canvas for eligibility and joining details.",
         "win": "Show what you built, explain your contribution and describe what you learned."
       }
     ]
