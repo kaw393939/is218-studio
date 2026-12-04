@@ -45,6 +45,6 @@ Choose your language/framework. Keep a bigger creative idea and a small finished
 
 RPS-001 keeps its supplied Python starter, original scope, checks, deadline and rubric. The four reviews for the creative application, group customer project and portfolio are now published in both Canvas sections. Follow their submission links and adopted rubric. Separate later Studios and exact Docker teaching requirements remain planned until posted; no category weights change. [What to hand in and the rubrics](/course/milestones).
 
-Nov 30–Dec 4 is finishing/review time. The announced final/redo block is Dec 16, 2:30–5 p.m. Eastern. [Dates](/course/schedule) · [Demo details](/demo-days).
+Nov 30–Dec 4 is finishing/review time. Regular-class demos are Dec 7/10 (003) and Dec 9/11 (001). The Dec 16 Zoom redo is only for students who receive a zero. [Dates](/course/schedule) · [Demo details](/demo-days).
 
 </details>

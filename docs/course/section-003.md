@@ -13,4 +13,4 @@ Check Canvas for what to submit and when it’s due.
 
 **Catching up?** [Creative Review 2](https://njit.instructure.com/courses/70713/assignments/769214) was the plan-only checkpoint. [Portfolio Review 2](https://njit.instructure.com/courses/70713/assignments/769222).
 
-[Remaining due dates](/course/schedule) · [What to hand in](/course/milestones) · [Demo Day and the Zoom final](/demo-days)
+[Remaining due dates](/course/schedule) · [What to hand in](/course/milestones) · [Demo Days and Zoom redo eligibility](/demo-days)

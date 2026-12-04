@@ -15,9 +15,11 @@ At Plan, link the programming research site and its repository in the individual
 
 ## Final products and Demo Day
 
-The three Final Product assessments use your finished work and live explanation at the **existing Review 4 URLs**. Have your creative project and portfolio ready **Dec 6 at 11:59 p.m. Eastern**. The group final is due **Dec 10 at 11:59 p.m. for 003** and **Dec 11 at 11:59 p.m. for 001**. There is **no new upload or report**; send a changed URL privately through Canvas Inbox.
+Submit the direct URL of the matching portfolio page in each Canvas final: creative application, group customer project, and portfolio. Do not submit the homepage or a slide deck. Link the live work and code, and show what changed after review with links to the relevant GitHub issues or changes. For group work, each student submits their own portfolio page and explains their own contribution.
 
-Prepare the short **PowerPoint supporting your live demonstration** required by those assignments. Teams prepare one shared deck; individuals prepare their own. Follow the [Demo Day presentation guidance](/demo-days#prepare-your-demo-day-powerpoint) and Canvas's confirmed slots, duration and delivery details.
+Sections have different final deadlines: **003: Dec 10 at 3:50 p.m. Eastern. 001: Dec 11 at 11:20 a.m. Eastern.** The separate creative and portfolio Improve deadline remains **Dec 6 at 11:59 p.m. Eastern**. Confirm the dates in the linked Canvas assignments.
+
+Slides are optional. [Demo Day preparation](/demo-days#prepare-your-demo-day-powerpoint).
 
 - **Section 001 final assessments:** [creative application](https://njit.instructure.com/courses/70712/assignments/769210) · [group customer project](https://njit.instructure.com/courses/70712/assignments/769211) · [portfolio](https://njit.instructure.com/courses/70712/assignments/769212).
 - **Section 003 final assessments:** [creative application](https://njit.instructure.com/courses/70713/assignments/769225) · [group customer project](https://njit.instructure.com/courses/70713/assignments/769226) · [portfolio](https://njit.instructure.com/courses/70713/assignments/769227).

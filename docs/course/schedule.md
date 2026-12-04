@@ -1,6 +1,6 @@
 # Your next class and due dates
 
-**All times are Eastern, 2026.** The four project reviews are **posted in Canvas** for both sections. Separate proposed Studios and unconfirmed demo arrangements remain labeled **Planned**. Check your section; the two sections meet on different days.
+**All times are Eastern, 2026.** The four project reviews are **posted in Canvas** for both sections. Separate proposed Studios remain labeled **Planned**. Check your section; the two sections meet on different days.
 
 | Section | Meeting | Start here |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ For Creative Review 2, Section 003 submits its research site and plan. Section 0
 | Canvas deadline | Section 003 | Section 001 |
 | --- | --- | --- |
 | Reviews 2–4 | Dec 7, 2:30 p.m. | Dec 9, 10 a.m. |
-| Final Product | Dec 10, 11:59 p.m. | Dec 11, 11:59 p.m. |
+| Final Product website URLs | Dec 10, 3:50 p.m. | Dec 11, 11:20 a.m. |
 
 Section 003 resumes group work in class **Monday, Nov 30**. Use class time to let a peer try the workflow, then fix what they find. Keep using the same group record.
 
@@ -38,8 +38,8 @@ Section 003 resumes group work in class **Monday, Nov 30**. Use class time to le
 - **Nov 25:** Friday classes meet on Wednesday. Section 001 meets at 10 a.m.; 003 does not meet that day.
 - **Nov 26–29:** Thanksgiving recess. No Thursday/Friday class.
 - **Nov 30–Dec 4:** finishing, peer review, repairs and rehearsal. Review 3 captures a build snapshot; no new topic starts. Keep the same links through the final target.
-- **Dec 6:** creative project and portfolio Improve/final-ready deadline, **11:59 p.m. Eastern**, not a Sunday class meeting.
-- **Dec 7/10 (003) and Dec 9/11 (001):** proposed regular-class demo dates.
-- **Dec 16, 2:30–5 p.m.:** final/redo block on Zoom for both sections. Check Canvas for the link and time slot. [Demo Days](/demo-days).
+- **Dec 6:** creative project and portfolio Improve deadline, **11:59 p.m. Eastern**, not a Sunday class meeting.
+- **Dec 7/10 (003) and Dec 9/11 (001):** regular-class demo dates.
+- **Dec 16, 2:30–5 p.m.:** Zoom redo for students who receive a zero only. Check Canvas for instructions. [Demo Days](/demo-days).
 
 [Registrar calendar](https://www.njit.edu/registrar/calendars) · [Official final schedule](https://www.njit.edu/registrar/exams/finalexams).

@@ -10,7 +10,7 @@ The [instructor research examples](/course/research-examples) connect the game n
 
 The earlier snapshots below document what was observed then. Their statements that reviews had not yet been posted are historical. Separate Studio 002/003 assignments, exact Docker teaching evidence and regular-class demo arrangements are not treated as posted without their own Canvas confirmation. RPS-001's original requirements, rubric and dates remain unchanged; this guide changes no course category weights.
 
-The November 5 Student View audit also confirmed all three Final Product assessments in each section: reuse of Review 4 URLs with no new upload/report, and a short PowerPoint supporting the live demonstration. [Final assessment links](/course/milestones#final-products-and-demo-day) · [Demo Day preparation](/demo-days#prepare-your-demo-day-powerpoint). These assignments do not add a paid host or public game-deployment requirement; the guide retains the reproducible local application option and suitable public portfolio hosting.
+**Historical, superseded by the December Canvas update:** The November 5 Student View audit described all three Final Product assessments in each section as reuse of Review 4 URLs with no new upload/report, and a short PowerPoint supporting the live demonstration. [Final assessment links](/course/milestones#final-products-and-demo-day) · [Demo Day preparation](/demo-days#prepare-your-demo-day-powerpoint). These assignments do not add a paid host or public game-deployment requirement; the guide retains the reproducible local application option and suitable public portfolio hosting.
 
 ## Canvas facts observed November 2
 

@@ -2,26 +2,22 @@
 
 Start from your portfolio, demonstrate your creative application and explain your own contribution to the group customer application. Use a real working task, one decision and its checks, plus one feedback-driven improvement. A polished narration cannot replace work you can explain.
 
-## Dates and status
+## Regular-class demos
 
-| Event | Status |
-| --- | --- |
-| **003 · Dec 7 and Dec 10**, normal class time | Planned regular-class demos. Slots and format need instructor confirmation. |
-| **001 · Dec 9 and Dec 11**, normal class time | Planned regular-class demos. |
-| **Dec 16 · 2:30–5 p.m. Eastern**, both sections | Already announced official final/redo block. |
-| **Dec 6 · 11:59 p.m. Eastern** | Creative project and portfolio Improve/final-ready deadline. |
+| Section | Demo dates | Canvas |
+| --- | --- | --- |
+| 003 | Dec 7 or Dec 10, normal class time | [Section 003 announcement](https://njit.instructure.com/courses/70713/discussion_topics/521708?is_announcement=true) |
+| 001 | Dec 9 or Dec 11, normal class time | [Section 001 announcement](https://njit.instructure.com/courses/70712/discussion_topics/521709?is_announcement=true) |
 
-**Group final:** Dec 10 for 003 and Dec 11 for 001, both at 11:59 p.m. Eastern.
+There is no separate in-class final or test. The Dec 16 Zoom redo (2:30–5 p.m. Eastern) is only for students who receive a zero. See Canvas for details.
 
-**Dec 16 is on Zoom for both sections.** Check Canvas for the meeting link and your presentation time. [Official schedule](https://www.njit.edu/registrar/exams/finalexams).
+## Prepare your demo {#prepare-your-demo-day-powerpoint}
 
-## Prepare your Demo Day PowerPoint
+Slides are optional. Use a short story: problem and audience → live demo → evidence and results → what you learned. Screenshots or simple visuals can help; leave time for questions.
 
-The published Final Product assignments require a **short PowerPoint presentation supporting the live demonstration**. Use a consulting-style story: problem and audience → solution and live demo → evidence and results → lessons and next steps.
+For each final, submit the direct URL of the matching portfolio page in Canvas, not your homepage or a slide deck. Link the live work and code, and show what changed after review with links to the relevant GitHub issues or changes. For group work, each student submits their own portfolio page and explains their own contribution. [Final assignment links and deadlines](/course/milestones#final-products-and-demo-day).
 
-Give each slide one clear takeaway. Use screenshots or simple visuals, show your own contribution, and keep the slides brief enough to leave room for the demonstration and questions. Teams prepare one shared deck; individuals prepare their own. Canvas will confirm presentation slots, duration and delivery details; this guide adds no slide-count or separate upload requirement.
-
-Keep final work, source and the continuing record at your Review 4 URLs. **No new upload or report** is required for the Final Product grade entries. If a URL changes, send the correction privately through Canvas Inbox. [Final Product links and review submission guidance](/course/milestones#final-products-and-demo-day).
+A page about your earlier calculator project is an optional résumé or portfolio addition, not part of the final or its grade.
 
 ## Prepare a short demonstration
 
